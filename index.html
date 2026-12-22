@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>你好，世界！｜測試首頁</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10152a;color:#faf5e8;font:16px system-ui,sans-serif;transition:.4s}body.day{background:#fff3dd;color:#152043}main{width:min(1100px,88%);margin:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between}header,footer,article{display:flex;align-items:center;justify-content:space-between;gap:20px}header,footer{padding:25px 0;font: bold 13px monospace;letter-spacing:1px}footer{border-top:1px solid #8792ac66;font-weight:400}h1{font-size:clamp(38px,6.3vw,84px);letter-spacing:-.05em;margin:16px 0}p{line-height:1.8;opacity:.8}button{border:none;border-radius:30px;background:#ffad78;color:#151b34;padding:15px 25px;font:bold 16px system-ui;cursor:pointer;margin-top:16px}button:hover{transform:translateY(-2px)}svg{width:46%}.day #sky{fill:#8fdad8}.day #sun{fill:#ffbf50}.day #stars{display:none}small{letter-spacing:3px;font:bold 14px monospace;color:#ffad78}.day small{color:#a43e15}@media(max-width:740px){article{flex-direction:column-reverse;text-align:center;padding:20px 0 40px}svg{width:min(80%,310px)}footer{font-size:11px}}
+</style>
+<main>
+<header><b>◈ &nbsp; HELLO WORLD</b><span>測試首頁</span></header>
+<article><section><small>GITHUB PAGES / 01</small><h1>你好，世界！</h1><p>首頁已載入。試著切換日夜模式，<br>看看遠方的山和天空怎麼變化。</p><button onclick="this.textContent=document.body.classList.toggle('day')?'☾　切換到夜晚':'☀　切換到白天'">☀　切換到白天</button></section>
+<svg viewBox="0 0 400 400" role="img" aria-label="山巒與湖面"><clipPath id="circle"><circle cx="200" cy="200" r="190"/></clipPath><g clip-path="url(#circle)">
+<path id="sky" fill="#374483" d="M0 0h400v400H0z"/>
+<g id="stars" fill="white"><circle cx="100" cy="95" r="2"/><circle cx="172" cy="57" r="2"/><circle cx="330" cy="120" r="2"/><path d="M140 116l3 10 10 3-10 3-3 10-3-10-10-3 10-3z"/></g>
+<circle id="sun" cx="250" cy="144" r="59" fill="#fff2c7"/>
+<path fill="#988ed7" d="M0 210L90 150 170 219 265 166 400 225V400H0"/>
+<path fill="#535399" d="M0 230L124 174 213 245 340 140 400 190V400H0"/>
+<path fill="#232e60" d="M0 175L192 265 400 196V400H0"/>
+<path fill="#579ab0" d="M0 260H400V400H0"/>
+<path stroke="#ffe5b0" stroke-width="5" stroke-linecap="round" d="M210 270h80m-64 13h45m-66 16h80m-54 18h30m-39 22h52"/>
+<path fill="#192446" d="M0 271L200 320 90 345 400 307V400H0"/>
+</g></svg></article>
+<footer><span>TAIPEI · UTC+8</span><time></time></footer></main>
+<script>
+const clock=new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',timeStyle:'medium',hour12:false});
+function tick(){document.querySelector('time').textContent=clock.format(new Date())}
+tick();setInterval(tick,1000)
+</script></html>
